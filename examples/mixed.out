@@ -1,0 +1,5 @@
+cycle_before: 1 2 1
+removed: 3 4 5
+kept: 0 1 2
+cycle_after: 1 2 1
+removed_again: -
